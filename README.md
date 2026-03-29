@@ -1,4 +1,4 @@
-# spec-driven
+# application-developments-ai-spec-driven
 
 A curated knowledge base of best practices for AI-assisted software development, focused on two complementary methodologies:
 
@@ -27,6 +27,10 @@ This repository exists to collect, refine, and share practical guidance for team
 - Developers integrating AI assistants into day-to-day feature development
 - Teams wanting to standardize how AI tools are used across a project
 - Anyone exploring spec-driven or prompt-driven workflows with tools like Claude Code
+
+## Repository
+
+[github.com/yoannlesouef/application-developments-ai-spec-driven](https://github.com/yoannlesouef/application-developments-ai-spec-driven)
 
 ## Contributing
 
